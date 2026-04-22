@@ -1,0 +1,20 @@
+export const Images = {
+    loginPlantBG: require("../assets/images/LoginPlantBG.png"),
+    home: require("../assets/images/home.png"),
+    search: require("../assets/images/search.png"),
+    profile: require("../assets/images/profile.png"),
+    notification: require("../assets/images/notification.png"),
+    homeBG: require("../assets/images/HomeHeaderImgBG.png"),
+    cart: require("../assets/images/cart.png"),
+    arrowRight: require("../assets/images/arrowRight.png"),
+    careKit: require("../assets/images/HometabFooter.png"),
+    plant: require("../assets/images/PlantImg.png"),
+    plant2: require("../assets/images/PlantImg2.png"),
+    plant3: require("../assets/images/PlantImg3.png"),
+    equipment: require("../assets/images/EquipmentImg.png"),
+    equipment2: require("../assets/images/EquipmentImg2.png"),
+    equipment3: require("../assets/images/EquipmentImg3.png"),
+    back: require("../assets/images/Back.png"),
+    avatar: require("../assets/images/Avatar.png"),
+    tick: require("../assets/images/Tick.png")
+}
